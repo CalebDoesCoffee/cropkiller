@@ -1,0 +1,109 @@
+[gd_scene format=3 uid="uid://ditkv0yje8174"]
+
+[ext_resource type="Script" uid="uid://cj4xy7acil3hk" path="res://Scripts/title_screen.gd" id="1_klylv"]
+[ext_resource type="PackedScene" uid="uid://dv8w0jg7xmjsd" path="res://Scenes/settings.tscn" id="2_p3fck"]
+[ext_resource type="Texture2D" uid="uid://dp8cf6aotig1c" path="res://Assets/Static/UI/Title_Screen.png" id="3_4gxqj"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_twnyg"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4gxqj"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="Title Screen" type="Control" unique_id=1241972059]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_klylv")
+
+[node name="background_texture" type="TextureRect" parent="." unique_id=436509859]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+mouse_filter = 2
+texture = ExtResource("3_4gxqj")
+
+[node name="buttons" type="Control" parent="." unique_id=165429918]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="playButton" type="Button" parent="buttons" unique_id=724570926]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -255.0
+offset_top = 166.0
+offset_right = 202.57007
+offset_bottom = 259.05005
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.21, 0.149, 0.145, 1)
+theme_override_font_sizes/font_size = 43
+theme_override_styles/normal = SubResource("StyleBoxFlat_twnyg")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_twnyg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_twnyg")
+text = "START"
+
+[node name="settingsButton" type="Button" parent="buttons" unique_id=67253964]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -242.0
+offset_top = 311.0
+offset_right = 8.0
+offset_bottom = 404.05005
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.21, 0.149, 0.145, 1)
+theme_override_font_sizes/font_size = 43
+theme_override_styles/normal = SubResource("StyleBoxFlat_twnyg")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_twnyg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_twnyg")
+text = "OPTIONS"
+
+[node name="exitButton" type="Button" parent="buttons" unique_id=337338681]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 33.0
+offset_top = 309.0
+offset_right = 200.0
+offset_bottom = 402.05005
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.21, 0.149, 0.145, 1)
+theme_override_font_sizes/font_size = 43
+theme_override_styles/normal = SubResource("StyleBoxFlat_twnyg")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_4gxqj")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4gxqj")
+text = "EXIT"
+
+[node name="Settings" parent="." unique_id=234339369 instance=ExtResource("2_p3fck")]
+visible = false
+layout_mode = 1
+
+[connection signal="mouse_entered" from="buttons/playButton" to="." method="_on_play_button_mouse_entered"]
+[connection signal="mouse_exited" from="buttons/playButton" to="." method="_on_play_button_mouse_exited"]
+[connection signal="pressed" from="buttons/playButton" to="." method="_on_play_button_pressed"]
+[connection signal="mouse_entered" from="buttons/settingsButton" to="." method="_on_settings_button_mouse_entered"]
+[connection signal="mouse_exited" from="buttons/settingsButton" to="." method="_on_settings_button_mouse_exited"]
+[connection signal="pressed" from="buttons/settingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="mouse_entered" from="buttons/exitButton" to="." method="_on_exit_button_mouse_entered"]
+[connection signal="mouse_exited" from="buttons/exitButton" to="." method="_on_exit_button_mouse_exited"]
+[connection signal="pressed" from="buttons/exitButton" to="." method="_on_exit_button_pressed"]

@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://dnp4jf3ogppkr"]
+
+[ext_resource type="PackedScene" uid="uid://b8ovjefffsdg4" path="res://Scenes/Common/enter_interact.tscn" id="1_fmrml"]
+[ext_resource type="PackedScene" uid="uid://bwh1ygntyub65" path="res://Scenes/Common/character.tscn" id="2_itjmj"]
+[ext_resource type="Resource" uid="uid://ctoct11jdkhnd" path="res://Dialogue/characters.dialogue" id="3_jxty1"]
+[ext_resource type="Texture2D" uid="uid://d3fqguaystee6" path="res://Assets/Static/Items/vellum.png" id="4_ey6nb"]
+
+[node name="Ruins" type="Control" unique_id=1225077850]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+
+[node name="block out" type="Control" parent="." unique_id=1149661973]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(1.665, 1.665)
+mouse_filter = 2
+
+[node name="ColorRect" type="ColorRect" parent="block out" unique_id=812040828]
+layout_mode = 0
+offset_right = 1156.0
+offset_bottom = 650.0
+mouse_filter = 2
+color = Color(0.23137255, 0.18431373, 0.15294118, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="block out" unique_id=1071364374]
+layout_mode = 0
+offset_left = 156.75676
+offset_top = 143.54355
+offset_right = 263.06305
+offset_bottom = 686.48645
+rotation = 0.22761929
+scale = Vector2(1.0744332, 0.87985057)
+mouse_filter = 2
+color = Color(0.34, 0.34, 0.34, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="block out" unique_id=739899813]
+layout_mode = 0
+offset_left = 385.58563
+offset_top = 81.681694
+offset_right = 491.8919
+offset_bottom = 624.6246
+rotation = -0.020860985
+scale = Vector2(1.0744332, 0.87985057)
+mouse_filter = 2
+color = Color(0.34, 0.34, 0.34, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="block out" unique_id=311077577]
+layout_mode = 0
+offset_left = 321.6137
+offset_top = 210.3507
+offset_right = 890.07526
+offset_bottom = 231.70409
+rotation = -0.020860985
+scale = Vector2(1.0744332, 0.87985057)
+mouse_filter = 2
+color = Color(0.34, 0.34, 0.34, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="block out" unique_id=869719985]
+layout_mode = 0
+offset_top = 519.0
+offset_right = 1153.0
+offset_bottom = 652.0
+mouse_filter = 2
+color = Color(0.3191159, 0.19822747, 0.11157357, 1)
+
+[node name="Enter (interact)" parent="." unique_id=856152866 instance=ExtResource("1_fmrml")]
+layout_mode = 1
+offset_left = 575.76
+offset_top = 831.2
+offset_right = 571.56
+offset_bottom = 823.95996
+destination_scene = "res://Scenes/village/fountain.tscn"
+
+[node name="Character" parent="." unique_id=1913923483 instance=ExtResource("2_itjmj")]
+layout_mode = 1
+offset_left = 245.0
+offset_top = 4.0
+offset_right = -322.0
+offset_bottom = 4.0
+character_name = "The Scribe"
+dialogue_to_use = ExtResource("3_jxty1")
+current_line = "scribe"
+item_texture = ExtResource("4_ey6nb")
+item_name = "Vellum"
+item_amount = 1
+item_name_to_give = "Relic"
+vanish_afterward = true

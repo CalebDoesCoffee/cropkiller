@@ -1,0 +1,131 @@
+[gd_scene format=3 uid="uid://327figd2nwo5"]
+
+[ext_resource type="PackedScene" uid="uid://b8ovjefffsdg4" path="res://Scenes/Common/enter_interact.tscn" id="1_ini1o"]
+[ext_resource type="PackedScene" uid="uid://bwh1ygntyub65" path="res://Scenes/Common/character.tscn" id="2_njo2r"]
+[ext_resource type="Resource" uid="uid://ctoct11jdkhnd" path="res://Dialogue/characters.dialogue" id="3_sf7o0"]
+[ext_resource type="Texture2D" uid="uid://wyox6e31m6bf" path="res://Assets/Static/Characters/temp3.png" id="3_w567t"]
+[ext_resource type="Texture2D" uid="uid://g12asulqo7xt" path="res://Assets/Static/Items/bone_meal.png" id="5_w567t"]
+
+[node name="Clinic" type="Control" unique_id=867743428]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+
+[node name="block out" type="Control" parent="." unique_id=1958603132]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+
+[node name="ColorRect" type="ColorRect" parent="block out" unique_id=615185898]
+layout_mode = 0
+offset_right = 1929.0
+offset_bottom = 1091.0
+mouse_filter = 2
+color = Color(0.23392546, 0.23392546, 0.23392543, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="block out" unique_id=360335860]
+layout_mode = 0
+offset_left = 80.0
+offset_top = 108.0
+offset_right = 327.0
+offset_bottom = 193.0
+mouse_filter = 2
+color = Color(0.36282945, 0.36282945, 0.36282945, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="block out" unique_id=1228278813]
+layout_mode = 0
+offset_left = 531.0
+offset_top = 467.0
+offset_right = 778.0
+offset_bottom = 552.0
+mouse_filter = 2
+color = Color(0.36282945, 0.36282945, 0.36282945, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="block out" unique_id=1958837181]
+layout_mode = 0
+offset_left = 736.0
+offset_top = 329.0
+offset_right = 983.0
+offset_bottom = 414.0
+mouse_filter = 2
+color = Color(0.36282945, 0.36282945, 0.36282945, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="block out" unique_id=848371433]
+layout_mode = 0
+offset_left = 830.0
+offset_top = 471.0
+offset_right = 1077.0
+offset_bottom = 556.0
+mouse_filter = 2
+color = Color(0.36282945, 0.36282945, 0.36282945, 1)
+
+[node name="ColorRect6" type="ColorRect" parent="block out" unique_id=1205820613]
+layout_mode = 0
+offset_left = 1571.0
+offset_top = 311.0
+offset_right = 1818.0
+offset_bottom = 396.0
+mouse_filter = 2
+color = Color(0.36282945, 0.36282945, 0.36282945, 1)
+
+[node name="ColorRect7" type="ColorRect" parent="block out" unique_id=773961078]
+layout_mode = 0
+offset_left = 1366.0
+offset_top = 405.0
+offset_right = 1613.0
+offset_bottom = 490.0
+mouse_filter = 2
+color = Color(0.36282945, 0.36282945, 0.36282945, 1)
+
+[node name="ColorRect8" type="ColorRect" parent="block out" unique_id=568846709]
+layout_mode = 0
+offset_left = 1688.0
+offset_top = 528.0
+offset_right = 1935.0
+offset_bottom = 613.0
+mouse_filter = 2
+color = Color(0.36282945, 0.36282945, 0.36282945, 1)
+
+[node name="ColorRect9" type="ColorRect" parent="block out" unique_id=1960295886]
+layout_mode = 0
+offset_left = -70.0
+offset_top = 483.0
+offset_right = 177.0
+offset_bottom = 568.0
+mouse_filter = 2
+color = Color(0.36282945, 0.36282945, 0.36282945, 1)
+
+[node name="ColorRect10" type="ColorRect" parent="block out" unique_id=458024804]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 587.0
+offset_right = 283.0
+offset_bottom = 672.0
+mouse_filter = 2
+color = Color(0.36282945, 0.36282945, 0.36282945, 1)
+
+[node name="Enter (interact)" parent="." unique_id=856152866 instance=ExtResource("1_ini1o")]
+layout_mode = 1
+offset_left = 1429.76
+offset_top = 720.2
+offset_right = 1308.8
+offset_bottom = 602.912
+destination_scene = "res://Scenes/village.tscn"
+
+[node name="Character" parent="." unique_id=1913923483 instance=ExtResource("2_njo2r")]
+layout_mode = 1
+offset_left = 272.0
+offset_right = -295.0
+character_name = "The Doctor"
+texture = ExtResource("3_w567t")
+dialogue_to_use = ExtResource("3_sf7o0")
+current_line = "doctor"
+item_texture = ExtResource("5_w567t")
+item_name = "Bone meal"
+item_amount = 1
+item_name_to_give = "door"

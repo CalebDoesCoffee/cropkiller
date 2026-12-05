@@ -1,0 +1,212 @@
+[gd_scene format=3 uid="uid://dy8vnie1qrvr4"]
+
+[ext_resource type="Script" uid="uid://chgefjiumeuba" path="res://Scripts/overlay_ui.gd" id="1_ebb53"]
+[ext_resource type="PackedScene" uid="uid://bfptlecct0y0u" path="res://Scenes/Common/item.tscn" id="3_lhtdh"]
+[ext_resource type="Texture2D" uid="uid://20uqhru02k5e" path="res://Assets/Static/UI/Click.png" id="4_giugb"]
+[ext_resource type="PackedScene" uid="uid://dv8w0jg7xmjsd" path="res://Scenes/settings.tscn" id="4_xps03"]
+[ext_resource type="Texture2D" uid="uid://cyjs7ye4m1c7l" path="res://Assets/Static/UI/Overlay_bars.png" id="6_giugb"]
+[ext_resource type="PackedScene" uid="uid://b8ovjefffsdg4" path="res://Scenes/Common/enter_interact.tscn" id="7_kv43d"]
+[ext_resource type="Texture2D" uid="uid://cq5swqlj5qdhc" path="res://Assets/Static/UI/Daytime.png" id="7_nv13e"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xps03"]
+bg_color = Color(0.45, 0.19589998, 0.10350001, 0.15686275)
+
+[node name="Overlay UI" type="CanvasLayer" unique_id=1983549700]
+script = ExtResource("1_ebb53")
+
+[node name="overlay_texture" type="TextureRect" parent="." unique_id=1407021968]
+offset_right = 1920.0
+offset_bottom = 1080.0
+mouse_filter = 2
+texture = ExtResource("6_giugb")
+
+[node name="weather_symbol" type="TextureRect" parent="." unique_id=81480995]
+unique_name_in_owner = true
+offset_right = 1920.0
+offset_bottom = 1080.0
+mouse_filter = 2
+texture = ExtResource("7_nv13e")
+
+[node name="leftBar" type="Control" parent="." unique_id=63557625]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 220.0
+offset_bottom = 1090.319
+mouse_filter = 2
+
+[node name="leftBarContainer" type="VBoxContainer" parent="leftBar" unique_id=1271413834]
+custom_maximum_size = Vector2(220, -1)
+layout_mode = 0
+offset_left = 6.0
+offset_top = 20.0
+offset_right = 206.0
+offset_bottom = 1077.0
+
+[node name="day_number" type="Label" parent="leftBar/leftBarContainer" unique_id=1382495929]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 27
+text = "(day)"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="leftBar/leftBarContainer" unique_id=1438785150]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+theme_override_constants/separation = 178
+
+[node name="time_label" type="Label" parent="leftBar/leftBarContainer" unique_id=1776474777]
+layout_mode = 2
+theme_override_font_sizes/font_size = 44
+text = "<time>"
+horizontal_alignment = 1
+
+[node name="travelButton" type="TextureButton" parent="leftBar" unique_id=2137907916]
+unique_name_in_owner = true
+custom_maximum_size = Vector2(180, 180)
+layout_mode = 0
+offset_left = 10.0
+offset_top = 893.0
+offset_right = 190.0
+offset_bottom = 1073.0
+size_flags_horizontal = 4
+size_flags_vertical = 8
+texture_normal = ExtResource("4_giugb")
+texture_pressed = ExtResource("4_giugb")
+texture_hover = ExtResource("4_giugb")
+texture_disabled = ExtResource("4_giugb")
+texture_focused = ExtResource("4_giugb")
+stretch_mode = 4
+
+[node name="sleepButton" type="Button" parent="leftBar" unique_id=253590691]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_top = 836.0
+offset_right = 212.0
+offset_bottom = 882.0
+theme_override_font_sizes/font_size = 29
+text = "Sleep!"
+
+[node name="rightBar" type="Control" parent="." unique_id=386355391]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 1702.0
+offset_top = -5.0
+offset_right = 1922.0
+offset_bottom = 1085.319
+mouse_filter = 2
+
+[node name="rightBarContainer" type="VBoxContainer" parent="rightBar" unique_id=83296854]
+custom_maximum_size = Vector2(220, -1)
+layout_mode = 0
+offset_left = 10.0
+offset_top = 17.0
+offset_right = 211.0
+offset_bottom = 1084.517
+
+[node name="itemsContainer" type="FlowContainer" parent="rightBar/rightBarContainer" unique_id=876207331]
+custom_maximum_size = Vector2(200, 760)
+layout_mode = 2
+size_flags_vertical = 3
+alignment = 1
+
+[node name="Slot1" parent="rightBar/rightBarContainer/itemsContainer" unique_id=798263575 instance=ExtResource("3_lhtdh")]
+visible = false
+layout_mode = 2
+item = ""
+
+[node name="Slot2" parent="rightBar/rightBarContainer/itemsContainer" unique_id=885021676 instance=ExtResource("3_lhtdh")]
+visible = false
+layout_mode = 2
+item = ""
+
+[node name="Slot3" parent="rightBar/rightBarContainer/itemsContainer" unique_id=1859815416 instance=ExtResource("3_lhtdh")]
+visible = false
+layout_mode = 2
+item = ""
+
+[node name="Slot4" parent="rightBar/rightBarContainer/itemsContainer" unique_id=1228890351 instance=ExtResource("3_lhtdh")]
+visible = false
+layout_mode = 2
+item = ""
+
+[node name="Slot5" parent="rightBar/rightBarContainer/itemsContainer" unique_id=530403542 instance=ExtResource("3_lhtdh")]
+visible = false
+layout_mode = 2
+item = ""
+
+[node name="Slot6" parent="rightBar/rightBarContainer/itemsContainer" unique_id=1301747895 instance=ExtResource("3_lhtdh")]
+visible = false
+layout_mode = 2
+item = ""
+
+[node name="Slot7" parent="rightBar/rightBarContainer/itemsContainer" unique_id=2081674677 instance=ExtResource("3_lhtdh")]
+visible = false
+layout_mode = 2
+item = ""
+
+[node name="Slot8" parent="rightBar/rightBarContainer/itemsContainer" unique_id=1720292494 instance=ExtResource("3_lhtdh")]
+visible = false
+layout_mode = 2
+item = ""
+
+[node name="Slot9" parent="rightBar/rightBarContainer/itemsContainer" unique_id=1317995489 instance=ExtResource("3_lhtdh")]
+visible = false
+layout_mode = 2
+item = ""
+
+[node name="Slot10" parent="rightBar/rightBarContainer/itemsContainer" unique_id=1195264595 instance=ExtResource("3_lhtdh")]
+visible = false
+layout_mode = 2
+item = ""
+
+[node name="Slot11" parent="rightBar/rightBarContainer/itemsContainer" unique_id=4111329 instance=ExtResource("3_lhtdh")]
+visible = false
+layout_mode = 2
+item = ""
+
+[node name="Slot12" parent="rightBar/rightBarContainer/itemsContainer" unique_id=689702338 instance=ExtResource("3_lhtdh")]
+visible = false
+layout_mode = 2
+item = ""
+
+[node name="panicStat" type="VBoxContainer" parent="rightBar/rightBarContainer" unique_id=507203070]
+layout_mode = 2
+
+[node name="label" type="Label" parent="rightBar/rightBarContainer/panicStat" unique_id=1262417256]
+layout_mode = 2
+theme_override_font_sizes/font_size = 38
+text = "Panic:"
+
+[node name="value" type="ProgressBar" parent="rightBar/rightBarContainer/panicStat" unique_id=764449657]
+custom_minimum_size = Vector2(0, 53.81)
+layout_mode = 2
+theme_override_font_sizes/font_size = 29
+theme_override_styles/fill = SubResource("StyleBoxFlat_xps03")
+allow_greater = true
+
+[node name="Settings" parent="." unique_id=234339369 instance=ExtResource("4_xps03")]
+visible = false
+
+[node name="transitionRect" type="ColorRect" parent="." unique_id=1009990901]
+visible = false
+offset_right = 1920.0
+offset_bottom = 1080.0
+color = Color(0, 0, 0, 1)
+
+[node name="Enter (interact)" parent="." unique_id=856152866 instance=ExtResource("7_kv43d")]
+offset_left = 1920.76
+offset_top = 1089.2
+offset_right = 1920.76
+offset_bottom = 1089.2
+scale = Vector2(1.495, 1.495)
+destination_scene = "res://Scenes/hint_scene.tscn"
+
+[node name="AnimatedSprite2D" parent="Enter (interact)" index="0" unique_id=1856665970]
+modulate = Color(1, 0.36078432, 0.95686275, 1)
+
+[connection signal="mouse_entered" from="leftBar/travelButton" to="." method="_on_travel_button_mouse_entered"]
+[connection signal="mouse_exited" from="leftBar/travelButton" to="." method="_on_travel_button_mouse_exited"]
+[connection signal="pressed" from="leftBar/travelButton" to="." method="_on_travel_button_pressed"]
+[connection signal="pressed" from="leftBar/sleepButton" to="." method="_on_sleep_button_pressed"]
+
+[editable path="Enter (interact)"]

@@ -1,0 +1,132 @@
+[gd_scene format=3 uid="uid://dv8w0jg7xmjsd"]
+
+[ext_resource type="Script" uid="uid://b41u355cb0d7l" path="res://Scripts/settings.gd" id="1_4geyq"]
+
+[node name="Settings" type="Control" unique_id=234339369]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4geyq")
+
+[node name="backgroundRect" type="ColorRect" parent="." unique_id=1399851912]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 578.0
+offset_top = 68.0
+offset_right = -597.0
+offset_bottom = -116.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.27258122, 0.4089595, 0.39135858, 1)
+
+[node name="optionsRect" type="ColorRect" parent="." unique_id=84157864]
+layout_mode = 0
+offset_left = 606.0
+offset_top = 127.0
+offset_right = 1294.0
+offset_bottom = 857.0
+mouse_filter = 2
+color = Color(0.12715846, 0.16848627, 0.16331589, 1)
+
+[node name="optionsContainer" type="VBoxContainer" parent="." unique_id=933400866]
+layout_mode = 0
+offset_left = 624.0
+offset_top = 77.0
+offset_right = 1284.0
+offset_bottom = 985.0
+
+[node name="title" type="Label" parent="optionsContainer" unique_id=385674815]
+layout_mode = 2
+theme_override_font_sizes/font_size = 33
+text = "Settings"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="optionsContainer" unique_id=1016301115]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+theme_override_constants/separation = 22
+
+[node name="resolution" type="HBoxContainer" parent="optionsContainer" unique_id=395326378]
+layout_mode = 2
+
+[node name="label" type="Label" parent="optionsContainer/resolution" unique_id=312016227]
+layout_mode = 2
+theme_override_font_sizes/font_size = 33
+text = "Resolution "
+
+[node name="OptionButton" type="OptionButton" parent="optionsContainer/resolution" unique_id=685176282]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+item_count = 2
+popup/item_0/text = "1920x1080"
+popup/item_0/id = 0
+popup/item_1/text = "1280x720"
+popup/item_1/id = 1
+
+[node name="fullscreen" type="HBoxContainer" parent="optionsContainer" unique_id=1007219106]
+layout_mode = 2
+
+[node name="label" type="Label" parent="optionsContainer/fullscreen" unique_id=477674645]
+layout_mode = 2
+theme_override_font_sizes/font_size = 33
+text = "Fullscreen"
+
+[node name="CheckBox" type="CheckBox" parent="optionsContainer/fullscreen" unique_id=2031043871]
+layout_mode = 2
+expand_icon = true
+
+[node name="volume" type="HBoxContainer" parent="optionsContainer" unique_id=591325281]
+layout_mode = 2
+
+[node name="label" type="Label" parent="optionsContainer/volume" unique_id=511847908]
+layout_mode = 2
+theme_override_font_sizes/font_size = 33
+text = "Master Volume "
+
+[node name="HSlider" type="HSlider" parent="optionsContainer/volume" unique_id=1874561135]
+custom_minimum_size = Vector2(403, 48)
+layout_mode = 2
+
+[node name="closeButton" type="Button" parent="." unique_id=1737233583]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -190.0
+offset_top = -155.0
+offset_right = 191.0
+offset_bottom = -118.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 23
+text = "Close"
+
+[node name="mainMenuButton" type="Button" parent="." unique_id=643829776]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -126.0
+offset_top = -273.0
+offset_right = 126.0
+offset_bottom = -233.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 19
+text = "Main Menu"
+
+[connection signal="item_selected" from="optionsContainer/resolution/OptionButton" to="." method="_on_option_button_item_selected"]
+[connection signal="pressed" from="optionsContainer/fullscreen/CheckBox" to="." method="_on_check_box_pressed"]
+[connection signal="value_changed" from="optionsContainer/volume/HSlider" to="." method="_on_volume_value_changed"]
+[connection signal="pressed" from="closeButton" to="." method="_on_close_button_pressed"]
+[connection signal="pressed" from="mainMenuButton" to="." method="_on_main_menu_button_pressed"]

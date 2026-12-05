@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://budlxrjx2glxw"]
+
+[ext_resource type="Script" uid="uid://lfotdqnx8e7p" path="res://Scripts/tile.gd" id="1_g01on"]
+[ext_resource type="Texture2D" uid="uid://cbcyso02cs3ey" path="res://Assets/Static/Crop/stage-1.png" id="2_g01on"]
+[ext_resource type="Texture2D" uid="uid://x6am8ijj1gr4" path="res://Assets/Static/UI/Pointer.png" id="3_he0e5"]
+
+[sub_resource type="Animation" id="Animation_he0e5"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("pointer:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(73, -2)]
+}
+
+[sub_resource type="Animation" id="Animation_55rbg"]
+resource_name = "bob"
+length = 0.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("pointer:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.53333336),
+"transitions": PackedFloat32Array(2.219139, 2.219139, 2.4622886),
+"update": 0,
+"values": [Vector2(73, -2), Vector2(73, 13.715), Vector2(73, -2)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_cxpwa"]
+_data = {
+&"RESET": SubResource("Animation_he0e5"),
+&"bob": SubResource("Animation_55rbg")
+}
+
+[node name="Tile" type="Control" unique_id=1169162392]
+custom_minimum_size = Vector2(180, 180)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1740.0
+offset_bottom = -900.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_g01on")
+
+[node name="texture" type="TextureRect" parent="." unique_id=1695716605]
+modulate = Color(1, 1, 1, 0.24705882)
+custom_minimum_size = Vector2(180, 180)
+custom_maximum_size = Vector2(180, 180)
+layout_mode = 0
+offset_right = 180.0
+offset_bottom = 180.0
+mouse_filter = 0
+texture = ExtResource("2_g01on")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="pointer" type="TextureRect" parent="." unique_id=897793922]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 73.0
+offset_top = -2.0
+offset_right = 106.0
+offset_bottom = 29.99991
+texture = ExtResource("3_he0e5")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=919768696]
+libraries/ = SubResource("AnimationLibrary_cxpwa")
+
+[connection signal="gui_input" from="texture" to="." method="_on_texture_gui_input"]
+[connection signal="mouse_entered" from="texture" to="." method="_on_texture_mouse_entered"]
+[connection signal="mouse_exited" from="texture" to="." method="_on_texture_mouse_exited"]

@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://dpdwewvmx1x4o"]
+
+[ext_resource type="Script" uid="uid://crb8g72gg83ng" path="res://Scripts/hint_scene.gd" id="1_uyqqj"]
+[ext_resource type="PackedScene" uid="uid://b8ovjefffsdg4" path="res://Scenes/Common/enter_interact.tscn" id="2_6rf6n"]
+
+[node name="Hint Scene" type="Control" unique_id=1440622676]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+script = ExtResource("1_uyqqj")
+
+[node name="block out" type="Control" parent="." unique_id=1925231836]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(1.67, 1.67)
+mouse_filter = 2
+
+[node name="ColorRect2" type="ColorRect" parent="block out" unique_id=1598395640]
+layout_mode = 0
+offset_top = -6.0
+offset_right = 1152.0
+offset_bottom = 655.0
+mouse_filter = 2
+color = Color(0.36, 0.31320003, 0.28800002, 1)
+
+[node name="ColorRect" type="ColorRect" parent="block out" unique_id=826717888]
+layout_mode = 0
+offset_top = 427.0
+offset_right = 1152.0
+offset_bottom = 655.0
+mouse_filter = 2
+color = Color(0.19, 0.09525333, 0.060799997, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="block out" unique_id=730512670]
+layout_mode = 0
+offset_left = 357.0
+offset_top = 203.0
+offset_right = 812.0
+offset_bottom = 505.0
+mouse_filter = 2
+color = Color(0.25, 0.2335, 0.2225, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="block out" unique_id=951510161]
+layout_mode = 0
+offset_left = 462.0
+offset_top = 124.0
+offset_right = 698.0
+offset_bottom = 505.0
+mouse_filter = 2
+color = Color(0.25, 0.2335, 0.2225, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="block out" unique_id=19828736]
+layout_mode = 0
+offset_left = 357.0
+offset_top = 204.99998
+offset_right = 490.1463
+offset_bottom = 586.0
+rotation = -0.66097003
+mouse_filter = 2
+color = Color(0.25, 0.2335, 0.2225, 1)
+
+[node name="ColorRect6" type="ColorRect" parent="block out" unique_id=1838041657]
+layout_mode = 0
+offset_left = 697.99994
+offset_top = 124.0
+offset_right = 836.4997
+offset_bottom = 396.7852
+rotation = 0.6092995
+mouse_filter = 2
+color = Color(0.25, 0.2335, 0.2225, 1)
+
+[node name="Enter (interact)" parent="." unique_id=856152866 instance=ExtResource("2_6rf6n")]
+layout_mode = 1
+offset_left = 531.76
+offset_top = 440.2
+offset_right = 410.80002
+offset_bottom = 324.91193
+destination_scene = "res://Scenes/farm_main.tscn"
+
+[node name="appearing_dialogue" type="Label" parent="." unique_id=1032573634]
+custom_minimum_size = Vector2(410, 300)
+layout_mode = 0
+offset_left = 698.0
+offset_top = 266.0
+offset_right = 1241.0
+offset_bottom = 789.0
+theme_override_colors/font_color = Color(0.2443687, 0.22660339, 0.21594295, 1)
+theme_override_colors/font_shadow_color = Color(0.20147112, 0.18817782, 0.17820656, 1)
+theme_override_constants/shadow_offset_x = 0
+theme_override_constants/shadow_offset_y = -4
+theme_override_constants/shadow_outline_size = -15
+theme_override_font_sizes/font_size = 54
+vertical_alignment = 1
+autowrap_mode = 3
+uppercase = true

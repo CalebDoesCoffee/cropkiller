@@ -1,0 +1,105 @@
+[gd_scene format=3 uid="uid://xubnt2fmkmwr"]
+
+[ext_resource type="Script" uid="uid://dys0m7odidsaq" path="res://Scripts/farm_main.gd" id="1_2a5if"]
+[ext_resource type="PackedScene" uid="uid://dy8vnie1qrvr4" path="res://Scenes/overlay_ui.tscn" id="1_52ce5"]
+[ext_resource type="PackedScene" uid="uid://budlxrjx2glxw" path="res://Scenes/Common/tile.tscn" id="3_747hk"]
+[ext_resource type="PackedScene" uid="uid://bemw8rowpfcje" path="res://Scenes/moving_parts_scene.tscn" id="5_0887f"]
+[ext_resource type="Texture2D" uid="uid://dn1sccamwwmsp" path="res://Assets/Static/UI/Main_Scene.png" id="6_c8hqi"]
+
+[node name="Farm (main)" type="Control" unique_id=965749534]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_2a5if")
+
+[node name="main_texture" type="TextureRect" parent="." unique_id=1496711703]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+mouse_filter = 2
+texture = ExtResource("6_c8hqi")
+
+[node name="Moving Parts Scene" parent="." unique_id=1538300653 instance=ExtResource("5_0887f")]
+layout_mode = 1
+offset_left = 15.0
+offset_top = -2.0
+offset_right = 15.0
+offset_bottom = -2.0
+
+[node name="overlay_ui" parent="." unique_id=1574630004 instance=ExtResource("1_52ce5")]
+
+[node name="farmingSpaces" type="Control" parent="." unique_id=166884964]
+anchors_preset = 0
+offset_left = 335.0
+offset_top = 177.0
+offset_right = 375.0
+offset_bottom = 217.0
+
+[node name="top_row" type="HBoxContainer" parent="farmingSpaces" unique_id=890236914]
+layout_mode = 0
+offset_left = -108.0
+offset_top = 485.0
+offset_right = 1360.0
+offset_bottom = 665.0
+
+[node name="tile1" parent="farmingSpaces/top_row" unique_id=1169162392 instance=ExtResource("3_747hk")]
+layout_mode = 2
+
+[node name="tile2" parent="farmingSpaces/top_row" unique_id=661170742 instance=ExtResource("3_747hk")]
+layout_mode = 2
+
+[node name="tile3" parent="farmingSpaces/top_row" unique_id=166288560 instance=ExtResource("3_747hk")]
+layout_mode = 2
+
+[node name="tile4" parent="farmingSpaces/top_row" unique_id=1109949921 instance=ExtResource("3_747hk")]
+layout_mode = 2
+
+[node name="tile5" parent="farmingSpaces/top_row" unique_id=1092556213 instance=ExtResource("3_747hk")]
+layout_mode = 2
+
+[node name="tile6" parent="farmingSpaces/top_row" unique_id=646245772 instance=ExtResource("3_747hk")]
+layout_mode = 2
+
+[node name="tile7" parent="farmingSpaces/top_row" unique_id=1991950020 instance=ExtResource("3_747hk")]
+layout_mode = 2
+
+[node name="tile8" parent="farmingSpaces/top_row" unique_id=1131268073 instance=ExtResource("3_747hk")]
+layout_mode = 2
+
+[node name="bottom_row" type="HBoxContainer" parent="farmingSpaces" unique_id=2022888321]
+layout_mode = 0
+offset_left = -108.0
+offset_top = 643.0
+offset_right = 1360.0
+offset_bottom = 823.0
+
+[node name="tile" parent="farmingSpaces/bottom_row" unique_id=312831232 instance=ExtResource("3_747hk")]
+layout_mode = 2
+
+[node name="tile2" parent="farmingSpaces/bottom_row" unique_id=1981973619 instance=ExtResource("3_747hk")]
+layout_mode = 2
+
+[node name="tile3" parent="farmingSpaces/bottom_row" unique_id=1892959313 instance=ExtResource("3_747hk")]
+layout_mode = 2
+
+[node name="tile4" parent="farmingSpaces/bottom_row" unique_id=1614333915 instance=ExtResource("3_747hk")]
+layout_mode = 2
+
+[node name="tile5" parent="farmingSpaces/bottom_row" unique_id=2104971384 instance=ExtResource("3_747hk")]
+layout_mode = 2
+
+[node name="tile6" parent="farmingSpaces/bottom_row" unique_id=1140878457 instance=ExtResource("3_747hk")]
+layout_mode = 2
+
+[node name="tile7" parent="farmingSpaces/bottom_row" unique_id=1823235584 instance=ExtResource("3_747hk")]
+layout_mode = 2
+
+[node name="tile8" parent="farmingSpaces/bottom_row" unique_id=269241447 instance=ExtResource("3_747hk")]
+layout_mode = 2
+
+[node name="cover_overlay" type="CanvasLayer" parent="." unique_id=532934986]
+visible = false
+
+[node name="fadeRect" type="ColorRect" parent="cover_overlay" unique_id=1662542678]
+offset_right = 1934.0
+offset_bottom = 1090.0
+color = Color(0, 0, 0, 1)

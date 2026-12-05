@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://bbj8rh78u4qlv"]
+
+[ext_resource type="PackedScene" uid="uid://bwh1ygntyub65" path="res://Scenes/Common/character.tscn" id="1_aolwr"]
+[ext_resource type="Texture2D" uid="uid://b5faycgl6k1g1" path="res://Assets/Static/Characters/temp5.png" id="2_nnct4"]
+[ext_resource type="Resource" uid="uid://ctoct11jdkhnd" path="res://Dialogue/characters.dialogue" id="3_sfc4q"]
+[ext_resource type="Texture2D" uid="uid://c77hstc12eeyd" path="res://Assets/Static/Items/horseshoes.png" id="4_0i6ww"]
+[ext_resource type="PackedScene" uid="uid://b8ovjefffsdg4" path="res://Scenes/Common/enter_interact.tscn" id="4_sfc4q"]
+
+[node name="Forge" type="Control" unique_id=868870775]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+
+[node name="block out" type="Control" parent="." unique_id=1410389916]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+
+[node name="ColorRect" type="ColorRect" parent="block out" unique_id=1283430563]
+layout_mode = 0
+offset_right = 1931.0
+offset_bottom = 1081.0
+mouse_filter = 2
+color = Color(0.056291588, 0.056291603, 0.056291595, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="block out" unique_id=93819449]
+layout_mode = 0
+offset_top = 997.0
+offset_right = 1931.0
+offset_bottom = 1081.0
+mouse_filter = 2
+color = Color(0.20628735, 0.12716138, 0.08875016, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="block out" unique_id=1914271158]
+layout_mode = 0
+offset_left = 982.0
+offset_top = -124.0
+offset_right = 1346.0
+offset_bottom = 1081.0
+mouse_filter = 2
+color = Color(0.14406255, 0.14406255, 0.14406249, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="block out" unique_id=656394616]
+layout_mode = 0
+offset_left = 616.0
+offset_top = 190.0
+offset_right = 1399.0
+offset_bottom = 1081.0
+mouse_filter = 2
+color = Color(0.1728327, 0.17283267, 0.17283267, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="block out" unique_id=1825496050]
+layout_mode = 0
+offset_left = 517.0
+offset_top = 694.0
+offset_right = 1513.0
+offset_bottom = 1081.0
+mouse_filter = 2
+color = Color(0.1728327, 0.17283267, 0.17283267, 1)
+
+[node name="Character" parent="." unique_id=1913923483 instance=ExtResource("1_aolwr")]
+layout_mode = 1
+offset_left = 262.0
+offset_top = 3.0
+offset_right = -305.0
+offset_bottom = 3.0
+character_name = "The Blacksmith"
+texture = ExtResource("2_nnct4")
+dialogue_to_use = ExtResource("3_sfc4q")
+current_line = "blacksmith"
+item_texture = ExtResource("4_0i6ww")
+item_name = "Horseshoes"
+item_amount = 1
+item_name_to_give = "Bundle of Precious Metals"
+vanish_afterward = true
+
+[node name="Enter (interact)" parent="." unique_id=856152866 instance=ExtResource("4_sfc4q")]
+layout_mode = 1
+offset_left = 675.336
+offset_top = 639.87604
+offset_right = 554.376
+offset_bottom = 522.588
+destination_scene = "res://Scenes/village.tscn"

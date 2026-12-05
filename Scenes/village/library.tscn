@@ -1,0 +1,142 @@
+[gd_scene format=3 uid="uid://blcgu8w358my3"]
+
+[ext_resource type="PackedScene" uid="uid://b8ovjefffsdg4" path="res://Scenes/Common/enter_interact.tscn" id="1_mph4a"]
+[ext_resource type="PackedScene" uid="uid://bwh1ygntyub65" path="res://Scenes/Common/character.tscn" id="2_mfpw0"]
+[ext_resource type="Resource" uid="uid://ctoct11jdkhnd" path="res://Dialogue/characters.dialogue" id="3_ksbeg"]
+[ext_resource type="Texture2D" uid="uid://wiibrwdq5oq4" path="res://Assets/Static/Characters/temp6.png" id="3_vdfvb"]
+[ext_resource type="Texture2D" uid="uid://dtnqop6jdwb48" path="res://Assets/Static/Items/seeds.png" id="5_1lxs4"]
+
+[node name="Library" type="Control" unique_id=631776935]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="block out" type="Control" parent="." unique_id=489561338]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(1.665, 1.665)
+mouse_filter = 2
+
+[node name="ColorRect" type="ColorRect" parent="block out" unique_id=50094030]
+layout_mode = 0
+offset_right = 1159.0
+offset_bottom = 656.0
+mouse_filter = 2
+color = Color(0.17085236, 0.124759786, 0.049393132, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="block out" unique_id=1283175892]
+layout_mode = 0
+offset_left = 79.0
+offset_right = 192.0
+offset_bottom = 656.0
+mouse_filter = 2
+color = Color(0.20161605, 0.1485914, 0.06465478, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="block out" unique_id=1486065230]
+layout_mode = 0
+offset_left = 298.0
+offset_right = 411.0
+offset_bottom = 656.0
+mouse_filter = 2
+color = Color(0.20161605, 0.1485914, 0.06465478, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="block out" unique_id=18568359]
+layout_mode = 0
+offset_left = 517.0
+offset_right = 630.0
+offset_bottom = 656.0
+mouse_filter = 2
+color = Color(0.20161605, 0.1485914, 0.06465478, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="block out" unique_id=1902794963]
+layout_mode = 0
+offset_left = 737.0
+offset_right = 850.0
+offset_bottom = 656.0
+mouse_filter = 2
+color = Color(0.20161605, 0.1485914, 0.06465478, 1)
+
+[node name="ColorRect6" type="ColorRect" parent="block out" unique_id=1808094775]
+layout_mode = 0
+offset_left = 957.0
+offset_right = 1070.0
+offset_bottom = 656.0
+mouse_filter = 2
+color = Color(0.20161605, 0.1485914, 0.06465478, 1)
+
+[node name="ColorRect7" type="ColorRect" parent="block out" unique_id=1676143811]
+clip_children = 2
+layout_mode = 0
+offset_left = 176.0
+offset_top = 176.0
+offset_right = 529.0
+offset_bottom = 666.0
+mouse_filter = 2
+color = Color(0.17085236, 0.124759786, 0.049393132, 1)
+
+[node name="ColorRect11" type="ColorRect" parent="block out/ColorRect7" unique_id=523920780]
+layout_mode = 0
+offset_left = 185.0
+offset_top = -28.0
+offset_right = 432.29498
+offset_bottom = 521.0
+mouse_filter = 2
+color = Color(0.19297782, 0.14172408, 0.060585313, 1)
+
+[node name="ColorRect9" type="ColorRect" parent="block out/ColorRect7" unique_id=907332525]
+layout_mode = 0
+offset_left = 15.916363
+offset_top = -159.95822
+offset_right = 263.21133
+offset_bottom = -9.259094
+rotation = 0.58496827
+mouse_filter = 2
+color = Color(0.2225653, 0.17073217, 0.09015564, 1)
+
+[node name="ColorRect10" type="ColorRect" parent="block out/ColorRect7" unique_id=2095139046]
+layout_mode = 0
+offset_left = 119.0
+offset_top = 18.0
+offset_right = 366.29498
+offset_bottom = 168.69913
+rotation = -0.77804846
+mouse_filter = 2
+color = Color(0.2225653, 0.17073217, 0.09015564, 1)
+
+[node name="ColorRect8" type="ColorRect" parent="block out" unique_id=1920179513]
+layout_mode = 0
+offset_left = 254.0
+offset_top = 240.0
+offset_right = 455.0
+offset_bottom = 665.0
+mouse_filter = 2
+color = Color(0.13433766, 0.09648568, 0.043521747, 1)
+
+[node name="Enter (interact)" parent="." unique_id=856152866 instance=ExtResource("1_mph4a")]
+layout_mode = 1
+offset_left = 1620.76
+offset_top = 718.2
+offset_right = 1499.8
+offset_bottom = 600.912
+mouse_filter = 0
+destination_scene = "res://Scenes/village.tscn"
+
+[node name="Character" parent="." unique_id=1913923483 instance=ExtResource("2_mfpw0")]
+layout_mode = 1
+offset_left = 240.0
+offset_top = 8.0
+offset_right = -327.0
+offset_bottom = 8.0
+character_name = "The Librarian"
+texture = ExtResource("3_vdfvb")
+dialogue_to_use = ExtResource("3_ksbeg")
+current_line = "librarian"
+item_texture = ExtResource("5_1lxs4")
+item_name = "Heirloom Seeds"
+item_amount = 5
+item_name_to_give = "Vellum"

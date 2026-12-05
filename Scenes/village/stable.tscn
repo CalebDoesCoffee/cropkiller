@@ -1,0 +1,108 @@
+[gd_scene format=3 uid="uid://bym2csi548he6"]
+
+[ext_resource type="PackedScene" uid="uid://b8ovjefffsdg4" path="res://Scenes/Common/enter_interact.tscn" id="1_hdco4"]
+[ext_resource type="PackedScene" uid="uid://bwh1ygntyub65" path="res://Scenes/Common/character.tscn" id="2_6ipi6"]
+[ext_resource type="Resource" uid="uid://ctoct11jdkhnd" path="res://Dialogue/characters.dialogue" id="3_05dfc"]
+[ext_resource type="Texture2D" uid="uid://i1yjse0g4g0a" path="res://Assets/Static/Characters/temp2.png" id="3_8e0sf"]
+[ext_resource type="Texture2D" uid="uid://1jqaiup2t57d" path="res://Assets/Static/Items/magic_compost.png" id="5_8e0sf"]
+
+[node name="Stable" type="Control" unique_id=1358494485]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+
+[node name="block out" type="Control" parent="." unique_id=1060201284]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(1.61, 1.61)
+mouse_filter = 2
+
+[node name="ColorRect" type="ColorRect" parent="block out" unique_id=1791665811]
+layout_mode = 0
+offset_right = 1156.0
+offset_bottom = 651.0
+mouse_filter = 2
+color = Color(0.18, 0.12642, 0.0954, 1)
+
+[node name="ColorRect6" type="ColorRect" parent="block out" unique_id=1038810819]
+layout_mode = 0
+offset_left = 500.0
+offset_top = 116.0
+offset_right = 1192.0
+offset_bottom = 670.0
+mouse_filter = 2
+color = Color(0.31549606, 0.19730571, 0.15827242, 1)
+
+[node name="ColorRect7" type="ColorRect" parent="block out" unique_id=410488907]
+layout_mode = 0
+offset_left = -8.0
+offset_top = 542.0
+offset_right = 1196.0
+offset_bottom = 683.0
+mouse_filter = 2
+color = Color(0.25, 0.16925, 0.16499999, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="block out" unique_id=1560707233]
+layout_mode = 0
+offset_left = 466.0
+offset_top = 25.0
+offset_right = 519.0
+offset_bottom = 676.0
+mouse_filter = 2
+color = Color(0.32940415, 0.24106425, 0.19063568, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="block out" unique_id=1259658849]
+layout_mode = 0
+offset_left = 417.0
+offset_top = 26.0
+offset_right = 1220.0
+offset_bottom = 149.0
+mouse_filter = 2
+color = Color(0.32940415, 0.24106425, 0.19063568, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="block out" unique_id=219889439]
+layout_mode = 0
+offset_left = 538.0
+offset_top = 471.0
+offset_right = 828.0
+offset_bottom = 630.0
+mouse_filter = 2
+color = Color(0.55677885, 0.40279102, 0.17534441, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="block out" unique_id=1209063295]
+layout_mode = 0
+offset_left = 535.0
+offset_top = 494.0
+offset_right = 830.0
+offset_bottom = 514.0
+mouse_filter = 2
+color = Color(0.33931455, 0.24349347, 0.18031421, 1)
+
+[node name="Enter (interact)" parent="block out" unique_id=856152866 instance=ExtResource("1_hdco4")]
+layout_mode = 1
+offset_left = 210.12
+offset_top = 355.6
+offset_right = 205.92
+offset_bottom = 348.36
+destination_scene = "res://Scenes/village.tscn"
+
+[node name="Character" parent="." unique_id=1913923483 instance=ExtResource("2_6ipi6")]
+layout_mode = 1
+offset_left = 310.0
+offset_top = 6.0
+offset_right = -257.0
+offset_bottom = 6.0
+character_name = "Stablehand"
+texture = ExtResource("3_8e0sf")
+dialogue_to_use = ExtResource("3_05dfc")
+current_line = "stablehand"
+item_texture = ExtResource("5_8e0sf")
+item_name = "Magic Compost"
+item_amount = 12
+is_item_a_tool = true
+item_name_to_give = "Horseshoes"

@@ -1,0 +1,230 @@
+[gd_scene format=3 uid="uid://i7yr62uya1ke"]
+
+[ext_resource type="PackedScene" uid="uid://b8ovjefffsdg4" path="res://Scenes/Common/enter_interact.tscn" id="1_eyu4o"]
+[ext_resource type="PackedScene" uid="uid://bwh1ygntyub65" path="res://Scenes/Common/character.tscn" id="2_nskmd"]
+[ext_resource type="Resource" uid="uid://ctoct11jdkhnd" path="res://Dialogue/characters.dialogue" id="3_1hhdm"]
+[ext_resource type="Texture2D" uid="uid://dix4df3jl1yn6" path="res://Assets/Static/Characters/temp7.png" id="3_086xr"]
+[ext_resource type="Texture2D" uid="uid://brjiqr3l11klo" path="res://Assets/Static/Items/cider.png" id="5_086xr"]
+
+[node name="Fountain" type="Control" unique_id=727470399]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+
+[node name="block out" type="Control" parent="." unique_id=1765521586]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(1.67, 1.67)
+mouse_filter = 2
+
+[node name="ColorRect20" type="ColorRect" parent="block out" unique_id=1426733775]
+layout_mode = 0
+offset_top = -46.0
+offset_right = 1153.0
+offset_bottom = 652.0
+mouse_filter = 2
+color = Color(0.23, 0.183195, 0.15409999, 1)
+
+[node name="ColorRect" type="ColorRect" parent="block out" unique_id=363412021]
+layout_mode = 0
+offset_top = 519.0
+offset_right = 1153.0
+offset_bottom = 652.0
+mouse_filter = 2
+color = Color(0.3191159, 0.19822747, 0.11157357, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="block out" unique_id=482179286]
+layout_mode = 0
+offset_left = 89.0
+offset_top = 519.0
+offset_right = 1030.0
+offset_bottom = 652.0
+mouse_filter = 2
+color = Color(0.16, 0.14357333, 0.1376, 1)
+
+[node name="ColorRect15" type="ColorRect" parent="block out" unique_id=286700450]
+layout_mode = 0
+offset_left = -11.749451
+offset_top = 667.37494
+offset_right = 165.7807
+offset_bottom = 800.37494
+rotation = -0.9734394
+mouse_filter = 2
+color = Color(0.16, 0.14357333, 0.1376, 1)
+
+[node name="ColorRect16" type="ColorRect" parent="block out" unique_id=20263721]
+layout_mode = 0
+offset_left = 926.80695
+offset_top = 625.87573
+offset_right = 1071.4441
+offset_bottom = 820.73584
+rotation = -0.8029793
+mouse_filter = 2
+color = Color(0.16, 0.14357333, 0.1376, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="block out" unique_id=1808609452]
+layout_mode = 0
+offset_left = 108.0
+offset_top = 528.0
+offset_right = 179.0
+offset_bottom = 560.0
+mouse_filter = 2
+color = Color(0.22438431, 0.20429191, 0.19424686, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="block out" unique_id=1052496718]
+layout_mode = 0
+offset_left = 148.0
+offset_top = 561.0
+offset_right = 210.0
+offset_bottom = 586.0
+mouse_filter = 2
+color = Color(0.22438431, 0.20429191, 0.19424686, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="block out" unique_id=1731157355]
+layout_mode = 0
+offset_left = 269.0
+offset_top = 588.0
+offset_right = 323.0
+offset_bottom = 608.0
+mouse_filter = 2
+color = Color(0.22438431, 0.20429191, 0.19424686, 1)
+
+[node name="ColorRect6" type="ColorRect" parent="block out" unique_id=1426871131]
+layout_mode = 0
+offset_left = 297.0
+offset_top = 545.0
+offset_right = 368.0
+offset_bottom = 577.0
+mouse_filter = 2
+color = Color(0.22438431, 0.20429191, 0.19424686, 1)
+
+[node name="ColorRect7" type="ColorRect" parent="block out" unique_id=246002946]
+layout_mode = 0
+offset_left = 553.0
+offset_top = 629.0
+offset_right = 628.0
+offset_bottom = 654.0
+mouse_filter = 2
+color = Color(0.22438431, 0.20429191, 0.19424686, 1)
+
+[node name="ColorRect8" type="ColorRect" parent="block out" unique_id=306117054]
+layout_mode = 0
+offset_left = 621.0
+offset_top = 566.0
+offset_right = 680.0
+offset_bottom = 592.0
+mouse_filter = 2
+color = Color(0.22438431, 0.20429191, 0.19424686, 1)
+
+[node name="ColorRect9" type="ColorRect" parent="block out" unique_id=960242396]
+layout_mode = 0
+offset_left = 504.0
+offset_top = 558.0
+offset_right = 575.0
+offset_bottom = 590.0
+mouse_filter = 2
+color = Color(0.22438431, 0.20429191, 0.19424686, 1)
+
+[node name="ColorRect10" type="ColorRect" parent="block out" unique_id=900502581]
+layout_mode = 0
+offset_left = 434.0
+offset_top = 621.0
+offset_right = 489.0
+offset_bottom = 646.0
+mouse_filter = 2
+color = Color(0.22438431, 0.20429191, 0.19424686, 1)
+
+[node name="ColorRect11" type="ColorRect" parent="block out" unique_id=1825903417]
+layout_mode = 0
+offset_left = 769.0
+offset_top = 603.0
+offset_right = 847.0
+offset_bottom = 639.0
+mouse_filter = 2
+color = Color(0.22438431, 0.20429191, 0.19424686, 1)
+
+[node name="ColorRect12" type="ColorRect" parent="block out" unique_id=1163546881]
+layout_mode = 0
+offset_left = 864.0
+offset_top = 553.0
+offset_right = 935.0
+offset_bottom = 585.0
+mouse_filter = 2
+color = Color(0.22438431, 0.20429191, 0.19424686, 1)
+
+[node name="ColorRect13" type="ColorRect" parent="block out" unique_id=1478714172]
+layout_mode = 0
+offset_left = 968.0
+offset_top = 603.0
+offset_right = 1039.0
+offset_bottom = 635.0
+mouse_filter = 2
+color = Color(0.22438431, 0.20429191, 0.19424686, 1)
+
+[node name="ColorRect14" type="ColorRect" parent="block out" unique_id=409197913]
+layout_mode = 0
+offset_left = 968.0
+offset_top = 603.0
+offset_right = 1039.0
+offset_bottom = 635.0
+mouse_filter = 2
+color = Color(0.22438431, 0.20429191, 0.19424686, 1)
+
+[node name="ColorRect18" type="ColorRect" parent="block out" unique_id=1699827577]
+layout_mode = 0
+offset_left = 497.0
+offset_top = 158.0
+offset_right = 567.0
+offset_bottom = 544.0
+mouse_filter = 2
+color = Color(0.24427432, 0.22155535, 0.21181682, 1)
+
+[node name="ColorRect19" type="Polygon2D" parent="block out" unique_id=1559373717]
+color = Color(0.63649994, 0.735775, 0.95, 0.19607843)
+polygon = PackedVector2Array(528, 67, 368, 185, 374, 412, 698, 424, 703, 181)
+
+[node name="ColorRect17" type="ColorRect" parent="block out" unique_id=608804642]
+layout_mode = 0
+offset_left = 296.0
+offset_top = 410.0
+offset_right = 773.0
+offset_bottom = 544.0
+mouse_filter = 2
+color = Color(0.31232667, 0.2865233, 0.2736269, 1)
+
+[node name="Enter (interact)" parent="." unique_id=856152866 instance=ExtResource("1_eyu4o")]
+layout_mode = 1
+offset_left = 396.76
+offset_top = 496.2
+offset_right = 275.80002
+offset_bottom = 378.91202
+destination_scene = "res://Scenes/village.tscn"
+
+[node name="Enter (interact)2" parent="." unique_id=1594120569 instance=ExtResource("1_eyu4o")]
+layout_mode = 1
+offset_left = 1603.76
+offset_top = 836.2
+offset_right = 1482.8002
+offset_bottom = 718.912
+destination_scene = "res://Scenes/village/ruins.tscn"
+
+[node name="Character" parent="." unique_id=1913923483 instance=ExtResource("2_nskmd")]
+layout_mode = 1
+offset_left = 261.0
+offset_top = -19.0
+offset_right = -306.0
+offset_bottom = -19.0
+character_name = "The Beer Seller"
+texture = ExtResource("3_086xr")
+dialogue_to_use = ExtResource("3_1hhdm")
+current_line = "beer_seller"
+item_texture = ExtResource("5_086xr")
+item_name = "Cider"
+item_amount = 10
+is_item_a_tool = true
+item_name_to_give = "Yeast"

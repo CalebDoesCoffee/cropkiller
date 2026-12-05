@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://blmqcifbaavu"]
+
+[ext_resource type="PackedScene" uid="uid://b8ovjefffsdg4" path="res://Scenes/Common/enter_interact.tscn" id="1_5ntb8"]
+[ext_resource type="PackedScene" uid="uid://bwh1ygntyub65" path="res://Scenes/Common/character.tscn" id="2_f8ths"]
+[ext_resource type="Resource" uid="uid://ctoct11jdkhnd" path="res://Dialogue/characters.dialogue" id="3_f8ths"]
+[ext_resource type="Texture2D" uid="uid://bygwh4cwhiyql" path="res://Assets/Static/Characters/temp4.png" id="3_lif2x"]
+[ext_resource type="Texture2D" uid="uid://dty4f3x2md7r" path="res://Assets/Static/Items/yeast.png" id="5_lif2x"]
+
+[node name="Bakehouse" type="Control" unique_id=664365687]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+
+[node name="block out" type="Control" parent="." unique_id=554655476]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(1.665, 1.665)
+
+[node name="ColorRect" type="ColorRect" parent="block out" unique_id=1153223234]
+layout_mode = 0
+offset_top = 350.0
+offset_right = 1159.0
+offset_bottom = 656.0
+mouse_filter = 2
+color = Color(0.10747976, 0.10747973, 0.10747973, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="block out" unique_id=1290337706]
+layout_mode = 0
+offset_top = 3.0
+offset_right = 1159.0
+offset_bottom = 356.0
+mouse_filter = 2
+color = Color(0.34, 0.15866669, 0.12240001, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="block out" unique_id=931405085]
+layout_mode = 0
+offset_top = 299.0
+offset_right = 1159.0
+offset_bottom = 356.0
+mouse_filter = 2
+color = Color(0.35, 0.1988, 0.16099998, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="block out" unique_id=1263870833]
+layout_mode = 0
+offset_left = 814.0
+offset_top = 150.0
+offset_right = 1069.0
+offset_bottom = 665.0
+mouse_filter = 2
+color = Color(0.35, 0.1988, 0.16099998, 1)
+
+[node name="Enter (interact)" parent="." unique_id=856152866 instance=ExtResource("1_5ntb8")]
+layout_mode = 1
+offset_left = 1539.76
+offset_top = 789.2
+offset_right = 1482.7999
+offset_bottom = 736.912
+destination_scene = "res://Scenes/village.tscn"
+
+[node name="Character" parent="." unique_id=1913923483 instance=ExtResource("2_f8ths")]
+layout_mode = 1
+offset_left = 284.0
+offset_top = 8.0
+offset_right = -283.0
+offset_bottom = 8.0
+character_name = "The Baker"
+texture = ExtResource("3_lif2x")
+dialogue_to_use = ExtResource("3_f8ths")
+current_line = "baker"
+item_texture = ExtResource("5_lif2x")
+item_name = "Yeast"
+item_amount = 1
+item_name_to_give = "Bone meal"
+vanish_afterward = true

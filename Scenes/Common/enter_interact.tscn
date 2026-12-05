@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://b8ovjefffsdg4"]
+
+[ext_resource type="Script" uid="uid://bxjyix7cbbqji" path="res://Scripts/enter_interact.gd" id="1_oshwu"]
+[ext_resource type="Texture2D" uid="uid://cwih5sgsjyld6" path="res://Assets/Static/UI/Mystery.png" id="2_oshwu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7x0ad"]
+size = Vector2(128, 128)
+
+[node name="Enter (interact)" type="Control" unique_id=856152866]
+layout_mode = 3
+anchor_left = -0.053000003
+anchor_top = -0.09
+anchor_right = 0.052
+anchor_bottom = 0.091000006
+offset_left = 61.056004
+offset_top = 58.320004
+offset_right = -59.904
+offset_bottom = -58.968002
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+script = ExtResource("1_oshwu")
+
+[node name="AnimatedSprite2D" type="Sprite2D" parent="." unique_id=1856665970]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_oshwu")
+
+[node name="Area2D" type="Area2D" parent="AnimatedSprite2D" unique_id=1619694145]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatedSprite2D/Area2D" unique_id=189573480]
+shape = SubResource("RectangleShape2D_7x0ad")
+
+[connection signal="input_event" from="AnimatedSprite2D/Area2D" to="." method="_on_area_2d_input_event"]
+[connection signal="mouse_entered" from="AnimatedSprite2D/Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="AnimatedSprite2D/Area2D" to="." method="_on_area_2d_mouse_exited"]

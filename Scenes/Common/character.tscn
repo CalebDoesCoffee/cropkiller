@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://bwh1ygntyub65"]
+
+[ext_resource type="Texture2D" uid="uid://c2bvnts5finss" path="res://caleb.jpg" id="1_glpr6"]
+[ext_resource type="Script" uid="uid://b5mcpc4vljxng" path="res://Scripts/character.gd" id="1_pjt0s"]
+[ext_resource type="Texture2D" uid="uid://dkvi428lex4fs" path="res://icon.svg" id="3_f121m"]
+
+[node name="Character" type="Control" unique_id=1913923483]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 299.0
+offset_right = -268.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_pjt0s")
+
+[node name="texture_rect" type="TextureRect" parent="." unique_id=554400512]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -214.5
+offset_right = 265.5
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+texture = ExtResource("1_glpr6")
+expand_mode = 1
+
+[node name="character_item" type="Control" parent="." unique_id=515152071]
+anchors_preset = 0
+offset_left = -246.0
+offset_top = -27.0
+offset_right = -206.0
+offset_bottom = 13.0
+mouse_filter = 2
+
+[node name="item_background" type="ColorRect" parent="character_item" unique_id=1811970027]
+custom_minimum_size = Vector2(0, 230)
+layout_mode = 0
+offset_left = 1230.0
+offset_top = 264.0
+offset_right = 1475.0
+offset_bottom = 494.0
+mouse_filter = 2
+color = Color(0, 0, 0, 0.47058824)
+
+[node name="item_container" type="VBoxContainer" parent="character_item" unique_id=175639268]
+layout_mode = 0
+offset_left = 1230.0
+offset_top = 277.0
+offset_right = 1475.0
+offset_bottom = 493.0
+mouse_filter = 2
+
+[node name="item_name" type="Label" parent="character_item/item_container" unique_id=885134875]
+layout_mode = 2
+theme_override_font_sizes/font_size = 33
+text = "shovel"
+horizontal_alignment = 1
+
+[node name="item_texture" type="TextureRect" parent="character_item/item_container" unique_id=166979401]
+custom_minimum_size = Vector2(0, 176.545)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("3_f121m")
+expand_mode = 3
+stretch_mode = 5
+
+[connection signal="gui_input" from="texture_rect" to="." method="_on_texture_gui_input"]
+[connection signal="mouse_entered" from="texture_rect" to="." method="_on_texture_rect_mouse_entered"]
+[connection signal="mouse_exited" from="texture_rect" to="." method="_on_texture_rect_mouse_exited"]

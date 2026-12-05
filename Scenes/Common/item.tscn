@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://bfptlecct0y0u"]
+
+[ext_resource type="Script" uid="uid://b4qvj3oi515py" path="res://Scripts/item.gd" id="1_il7x1"]
+[ext_resource type="Texture2D" uid="uid://dkvi428lex4fs" path="res://icon.svg" id="1_yqui5"]
+
+[node name="Item" type="Control" unique_id=798263575]
+custom_minimum_size = Vector2(95, 95)
+layout_mode = 3
+anchor_right = 0.048
+anchor_bottom = 0.085
+offset_right = 2.8399963
+offset_bottom = 3.199997
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_il7x1")
+item = "seeds"
+
+[node name="item_texture" type="TextureRect" parent="." unique_id=454760895]
+custom_maximum_size = Vector2(85, 85)
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+texture = ExtResource("1_yqui5")
+stretch_mode = 4
+
+[node name="amount_label" type="Label" parent="." unique_id=106487252]
+layout_mode = 0
+offset_left = -4.0
+offset_top = -5.0
+offset_right = 85.0
+offset_bottom = 93.0
+theme_override_font_sizes/font_size = 19
+text = "#"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="item_name_label" type="Label" parent="." unique_id=58494219]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -51.5
+offset_top = -96.0
+offset_right = 36.5
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 14
+text = "item"
+vertical_alignment = 2
+
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]
+[connection signal="mouse_entered" from="item_texture" to="." method="_on_item_texture_mouse_entered"]
+[connection signal="mouse_exited" from="item_texture" to="." method="_on_item_texture_mouse_exited"]
