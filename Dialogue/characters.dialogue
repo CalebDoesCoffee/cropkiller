@@ -1,0 +1,156 @@
+~ baker
+The Baker: Welcome in.
+The Baker: If you're as sick as the rest, buy what you need and get out.
+=> END
+
+~ baker_trade
+The Baker: Prices are stiff right now. That'd be because my crops have been scarce.
+The Baker: I could really do with something to give 'em a leg up. Some [b]bonemeal[/b] oughta do.
+=> END
+
+~ baker_item_obtained
+The Baker: Hey!
+The Baker: Is that [b]bonemeal[/b]?![speed=3.0]
+The Baker: [next=auto]Here, have some of.. uh...
+The Baker: [next=auto] -this...
+The Baker: [next=auto]...and I'll take that!
+The Baker: [next=auto]
+=> END
+
+~ beer_seller
+The Beer Seller: I'm all out! Do you understand?
+The Beer Seller: And I ain't need no more botherin'! So just take yerself somewhere else!
+=> END
+
+~ beer_seller_trade
+The Beer Seller: Ye mean to tell me you ain't understand the first time?
+The Beer Seller: I don't got the resources to brew!
+The Beer Seller: I sure ain't fixin' to without no [b]yeast![/b]
+=> END
+
+~ beer_seller_item_obtained
+The Beer Seller: I'll take yer deal of yeast!
+The Beer Seller: I ain't gonna use this. Take it, it'd make us even.
+=> END
+
+~ doctor
+The Doctor: ...
+=> END
+
+~ doctor_trade
+He's too busy to notice your face full of concern while serving the sick.
+The [b]broken-down door[/b] of the entrance floods the clinic with heartless, frosty air.
+Perhaps if you could illustrate your helpfulness to him in some way, he will address you...
+=> END
+
+~ doctor_item_obtained
+The Doctor: ...
+The Doctor: ..you fixed the entrance?
+The Doctor: Please, don't do this for free.
+The Doctor: You tend to the farm uphill?
+The Doctor: Take this.
+The Doctor: ...I thank you.
+In a single swoop, the doctor refocuses to his work and ends the conversation.
+=> END
+
+~ blacksmith
+The Blacksmith: Oh, hello.
+The Blacksmith: ...
+The Blacksmith: Uh... is there something I can do you for?
+=> END
+
+~ blacksmith_trade
+The Blacksmith: Because of recent events, there aren't any travellers. I used up my more [b]valuable metals[/b] by now.
+The Blacksmith: I can't offer you anything for the time being.
+=> END
+
+~ blacksmith_item_obtained
+The Blacksmith: Sir, what are those metals that you're carrying?
+The Blacksmith: They look to be quite common. But... I'm in need of metals.
+The Blacksmith: Because of this, I'll make you a generous offer!
+The Blacksmith: These horseshoes are in great condition. Here.
+The Blacksmith: Cheer up, these particular horseshoes have brought generations of luck and wealth.
+The Blacksmith: Besides... I'm taking the metals regardless.
+=> END
+
+~ seamstress
+Please, come in!
+Welcome to my shop. Look around, as you please.
+I try to bring extra focus to my work during times like this, so I have quite the selection.
+
+=> END
+
+~ carpenter
+Hey, do ye need somethin' built?
+It'll be money upfront... I'm busy, so make yer distraction quick.
+
+=> END
+
+~ librarian
+The Librarian: Hello.
+=> END
+
+~ librarian_trade
+The Librarian: I can't offer you anything.
+The Librarian: These books are too little in quantity, and each book's [b]material[/b] surely values itself highly.
+The Librarian: Unless you're willing to make a favorable trade, there will be no subject matter.
+=> END
+
+~ librarian_item_obtained
+The Librarian: ...where did you get this? A bundle of vellum...
+The Librarian: I would be delighted to have this.
+The Librarian: Please accept these rare heirloom seeds. 
+The Librarian: They've been well-kept, but our library doesn't have a utilization for them.
+The Librarian: Thank you. Good day.
+=> END
+
+~ stablehand
+The Stablehand: Hello. Please be kind to our horses.
+
+~ stablehand_trade
+The Stablehand: What can I do for you?
+The Stablehand: I can tell the horses have been afflicted emotionally.
+The Stablehand: I can't help myself but do everything I can to [b]take care of them.[/b]
+=> END
+
+~ stablehand_item_obtained
+The Stablehand: You're giving me these horseshoes?
+The Stablehand: You took care of my horses...
+The Stablehand: Please accept this token of my gratitude!
+The Stablehand: My very special magic compost, sure to perk your crops right up!
+=> END
+
+~ scribe
+The Scribe: Come, come.
+The Scribe: What knowledge do you seek?
+The Scribe: Be descriptive, lest you recieve a vague-mannered answer.
+=> scribe_trade_question
+
+~ scribe_trade
+The Scribe: What knowledge do you seek?
+~ scribe_trade_question
+- Nothing
+	You: Nothing, I apologize.
+- Doctor
+	You: What is it that the doctor of the town desires?
+	The Scribe: The doctor...
+	The Scribe: He would be pleased to recieve help.
+	The Scribe: Perhaps... fixing the front entrance to the clinic would suffice for his consideration.
+	The Scribe: Do you have anything further?
+	=> scribe_trade_question
+- You
+	You: What is it that you desire?
+	The Scribe: Me... I'm in search of new spiritual curiosity.
+	The Scribe: This is the cause behind my trip to the ruins beside us now.
+	The Scribe: I would appreciate a finding of the [b]physical form.[/b]
+	=> scribe_trade_question
+=> END
+
+~ scribe_item_obtained
+The Scribe: I'm quite interested in that relic you're carrying alongside you.
+The Scribe: Would you mind if I have a closer look at it?
+The Scribe: I will give you a finely-cut piece of vellum in return, in order to make it worthwhile for you.
+You agree to trade.
+The Scribe: Bless you.
+The Scribe: I will be going... be well.
+=> END

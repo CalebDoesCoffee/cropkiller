@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://ctoct11jdkhnd"
+path="res://.godot/imported/characters.dialogue-a3114e6760de20153ae8629f66694519.tres"
+
+[deps]
+
+source_file="res://Dialogue/characters.dialogue"
+dest_files=["res://.godot/imported/characters.dialogue-a3114e6760de20153ae8629f66694519.tres"]
+
+[params]
+
+defaults=true
